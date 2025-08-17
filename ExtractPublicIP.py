@@ -1,6 +1,6 @@
-import requests
+import httpx
 
-response = requests.get("https://api.ipify.org/?format=json")
+response = httpx.get("https://api.ipify.org/?format=json")
 
 if response.status_code  == 200:
     data = response.json()
