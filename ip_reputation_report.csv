@@ -1,0 +1,11 @@
+IP Address,Reputation Score,Threat Label
+192.168.0.200,84,clean
+10.10.10.10,14,Phishing
+203.0.113.45,27,Phishing
+8.8.8.8,71,clean
+192.168.1.101,36,VPN
+1.1.1.1,54,VPN
+192.0.2.14,99,clean
+172.16.0.5,90,clean
+10.0.0.23,38,Suspicious
+198.51.100.22,12,Phishing
